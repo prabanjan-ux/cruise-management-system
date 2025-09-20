@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Bookings</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/booking.css') }}">
+</head>
+<body>
+    <h2>My Bookings</h2>
+
+    {% if bookings %}
+    <table border="1">
+        <tr>
+            <th>Booking ID</th>
+            <th>Cruise Name</th>
+            <th>Passengers</th>
+            <th>Amount</th>
+            <th>Departure</th>
+            <th>Arrival</th>
+            <th>Status</th>
+            <th>Action</th>
+        </tr>
+        {% for b in bookings %}
+        <tr>
+            <td>{{ b.booking_id }}</td>
+            <td>{{ b.cruisename }}</td>
+            <td>{{ b.num_passengers }}</td>
+            <td>₹{{ b.total_amount }}</td>
+            <td>{{ b.departure_date }}</td>
+            <td>{{ b.arrival_date }}</td>
+            <td>{{ b.status  }}</td>
+            <td>
+                {% if b.status == 'CONFIRMED' %}
+                <form action="{{ url_for('cancel_booking') }}" method="POST" style="display:inline;">
+                    <input type="hidden" name="booking_id" value="{{ b.booking_id }}">
+                    <button type="submit">Cancel</button>
+                </form>
+                {% else %}
+                N/A
+                {% endif %}
+            </td>
+        </tr>
+        {% endfor %}
+    </table>
+    {% else %}
+    <p>You have no bookings.</p>
+    {% endif %}
+
+    <a href="{{ url_for('home') }}">Back to Home</a>
+</body>
+</html>

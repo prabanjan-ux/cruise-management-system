@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cruise Paradise</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/home.css') }}">
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="branding">Cruise Paradise</div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="overlay">
+            <div class="hero-content">
+                <h1>Wave Around the World.</h1>
+                <p>Easily search and book your dream cruise online. Experience unforgettable journeys with our
+                    exceptional cruise packages.</p>
+                <a href="{{ url_for('passenger_login') }}" class="btn">Login</a>
+            </div>
+        </div>
+    </section>
+
+    <script src="{{ url_for('static', filename='js/home.js') }}"></script>
+
+    <!-- Featured Cruises Section -->
+    <section class="featured">
+        <h2>Featured Cruises</h2>
+        <p>Discover our handpicked selection of popular cruises.</p>
+    </section>
+    <!-- Footer Section -->
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="footer-container">
+
+            <!-- Column 1: Company Info -->
+            <div class="footer-column company-info">
+                <img src="{{ url_for('static', filename='images/logo.jpg') }}" alt="Cruise Paradise Logo" class="logo" />
+                <p>
+                    Cruise Paradise by Oceanic Leisure Ltd is India’s premier cruise line. We promote cruise culture with
+                    style,
+                    luxury, and unforgettable Indian experiences.
+                </p>
+
+                <div class="social-icons">
+                    <a href="#"><i class="fa fa-linkedin"></i></a>
+                    <a href="#"><i class="fa fa-instagram"></i></a>
+                    <a href="#"><i class="fa fa-facebook"></i></a>
+                    <a href="#"><i class="fa fa-youtube-play"></i></a>
+                </div>
+            </div>
+
+            <!-- Column 2: Links -->
+            <div class="footer-column">
+                <h3>Links</h3>
+                <ul>
+                    <li><a href="#">Group Booking Form</a></li>
+                    <li><a href="#">Agent Login</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Ports</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Blogs</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3: Privacy -->
+            <div class="footer-column">
+                <h3>Privacy & Policy</h3>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Onboard Policy</a></li>
+                    <li><a href="#">Clean Waves Policy</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Support Section -->
+        <div class="footer-support">
+            <h3>Customer Support:</h3>
+            <p><i class="fa fa-phone"></i> +91-8050324100</p>
+            <p>(Mon to Fri - 9 AM to 8 PM)<br />
+            </p>
+            <p><i class="fa fa-envelope"></i> www.cruiseparadise.com</p>
+        </div>
+
+        <!-- Bottom Text -->
+        <div class="footer-bottom">
+            <p>&copy; 2025 Cruise Paradise. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>

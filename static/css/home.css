@@ -1,0 +1,150 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #e0f7fa;
+    color: #ffffff;
+}
+
+/* Branding Header */
+.branding {
+    text-align: center;
+    font-family: 'Pacifico', cursive;
+    font-size: 3.5rem;
+    padding: 1rem;
+    background-color: #00384d;
+    color: #a3e4f3;
+}
+
+/* Header */
+header {
+    background-color: #00384d;
+    padding: 1rem 0;
+}
+
+/* Hero Section */
+.hero {
+    background: url('/static/images/cruise.jpg');
+    height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.overlay {
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 2rem;
+    text-align: center;
+    width: 100%;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    font-weight: bold;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+    color: #e0f7fa;
+}
+
+.btn {
+    background-color: #00bcd4;
+    padding: 0.8rem 1.5rem;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: #0097a7;
+}
+
+/* Featured Cruises Section */
+.featured {
+    text-align: center;
+    padding: 3rem 10%;
+    color: #003844;
+    background-color: #e0f7fa;
+}
+
+.featured h2 {
+    font-size: 2.2rem;
+    margin-bottom: 0.5rem;
+}
+
+.featured p {
+    font-size: 1rem;
+}
+.footer {
+    background-color: #0d2d51;
+    color: #cfd8dc;
+    padding: 3rem 2rem 1rem;
+    font-size: 0.95rem;
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 2rem;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.footer-column {
+    flex: 1;
+    min-width: 250px;
+}
+
+.footer-column h3 {
+    color: #ff6e6e;
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-column ul li {
+    margin-bottom: 0.6rem;
+}
+
+.footer-column ul li a {
+    color: #cfd8dc;
+    text-decoration: none;
+}
+
+.footer-column ul li a:hover {
+    color: #00bcd4;
+}
+
+.logo {
+    width: 100px;
+    height: auto;
+    margin-bottom: 1rem;
+    filter: drop-shadow(2px 2px 4px #00305265);
+}
+.social-icons a {
+    margin-right: 10px;
+    font-size: 1.2rem;
+    color: #cfd8dc;
+    transition: color 0.3s;
+}
+
+.social-icons a:hover {
+    color: #00bcd4;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 1.5rem;
+    border-top: 1px solid #1a3a5c;
+    color: #cfd8dc;
+}
